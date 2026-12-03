@@ -11,8 +11,8 @@ def main():
 
     weights = pd.DataFrame({
         "HRP": hrp_weights(x),
-        "IVP": ivp_weights(x),
-        "MinVar": min_variance_weights(x),
+        "IVP": ivp_weights(x),      # Inverse-Variance Portfolio
+        "MinVar": min_variance_weights(x),      # from mean-variance algo Markowitz (1952)
         "Equal": equal_weights(x),
     })
     print(weights.round(3))
